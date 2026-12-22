@@ -37,6 +37,10 @@ All three passed on 7 October 2026, including every cap-two three-base exchange 
 
 ## Credits
 
-Prepared with AI assistance. Internal reviews are not external validation or a priority proof. No new licence is granted to supplied manuscripts or third-party material. Problem source: [Thomas Bloom's page](https://www.erdosproblems.com/1060). Other problems: [index](https://github.com/cubres/erdos-research-index).
+Prepared with AI assistance. Internal reviews are not external validation or a priority proof. Problem source: [Thomas Bloom's page](https://www.erdosproblems.com/1060). Other problems: [index](https://github.com/cubres/erdos-research-index).
+
+## Licence
+
+Our own programs are under the [MIT licence](LICENSE). Manuscripts and third-party material are not covered by it.
 
 Working log: [docs/LOG.md](docs/LOG.md).
